@@ -1,0 +1,177 @@
+# ==============================
+
+# 🔒 ENV & SECRETS
+
+# ==============================
+
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+secrets.json
+config/secrets.yaml
+
+# API keys / credentials
+
+*api_key*
+*apikey*
+*token*
+credentials.json
+
+# ==============================
+
+# 🐍 PYTHON
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# ==============================
+
+# 📦 PACKAGES & BUILD
+
+# ==============================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# ==============================
+
+# 🧠 ML / AI FILES
+
+# ==============================
+
+# Models (very large files)
+
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Datasets
+
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# Vector DB / embeddings
+
+*.faiss
+*.index
+chroma/
+chromadb/
+faiss_index/
+
+# ==============================
+
+# 📊 LOGS & OUTPUTS
+
+# ==============================
+
+logs/
+*.log
+outputs/
+results/
+tmp/
+temp/
+
+# Generated media
+
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+
+# ==============================
+
+# ⚙️ IDE / EDITOR
+
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+
+# 🖥️ OS FILES
+
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+
+# 🚀 DEPLOYMENT
+
+# ==============================
+
+*.sqlite3
+db.sqlite3
+
+# Docker
+
+*.env.docker
+docker-compose.override.yml
+
+# ==============================
+
+# 🧪 TEST / CACHE
+
+# ==============================
+
+.cache/
+pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# ==============================
+
+# 🧩 MULTI-AGENT SPECIFIC
+
+# ==============================
+
+# Agent memory / state
+
+memory/
+agent_states/
+conversation_history/
+
+# Tool outputs
+
+tool_outputs/
+scratchpad/
+
+# Experiment tracking
+
+wandb/
+mlruns/
